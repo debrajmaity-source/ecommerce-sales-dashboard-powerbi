@@ -9,5 +9,4 @@ Interactive Power BI report built on ecommerce orders data with custom DAX measu
 - Average Order Value (AOV): 11.65K
 
 ## Files
-- `NEW TODAY PROJECT.pbix`
-- `dashboard-preview.png`
+- `NEW TODAY PROJECT.pbix
